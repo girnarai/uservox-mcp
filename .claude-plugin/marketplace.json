@@ -1,0 +1,15 @@
+{
+  "name": "uservox",
+  "description": "Plugins for the Uservox voice-AI CRM (MCP server at mcp.uservox.ai).",
+  "owner": {
+    "name": "Uservox",
+    "url": "https://uservox.ai"
+  },
+  "plugins": [
+    {
+      "name": "uservox-mcp",
+      "source": "./plugins/uservox-mcp",
+      "description": "Read and act on Uservox leads, calls, agents, analytics and WhatsApp from Claude Code."
+    }
+  ]
+}

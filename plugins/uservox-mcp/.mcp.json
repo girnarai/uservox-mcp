@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "uservox": {
+      "type": "http",
+      "url": "https://mcp.uservox.ai/mcp"
+    }
+  }
+}

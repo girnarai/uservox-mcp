@@ -1,0 +1,16 @@
+{
+  "name": "uservox-mcp",
+  "description": "Read and act on Uservox leads, calls, agents, analytics and WhatsApp from Claude Code.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Uservox",
+    "url": "https://uservox.ai"
+  },
+  "homepage": "https://docs.uservox.ai/essentials/mcp-clients",
+  "mcpServers": {
+    "uservox": {
+      "type": "http",
+      "url": "https://mcp.uservox.ai/mcp"
+    }
+  }
+}
