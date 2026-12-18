@@ -1,7 +1,7 @@
 {
-  "name": "uservox-mcp",
-  "description": "Read and act on Uservox leads, calls, agents, analytics and WhatsApp from Claude Code.",
-  "version": "1.0.0",
+  "name": "uservox",
+  "description": "Read and update Uservox CRM records from Claude Code: leads, calls, agents, processes, analytics and WhatsApp. Can send invoice, export, invite and WhatsApp test emails/messages; publish WhatsApp templates to Meta; create and clone records and test cases; delete or archive FAQ sets, templates, decisions and leads; change access to projects and billing profiles; and email dealer login credentials (admin only). No payment, purchase or credit top-up tool exists. See README for the full tool list.",
+  "version": "1.0.1",
   "author": {
     "name": "Uservox",
     "url": "https://uservox.ai"
@@ -12,5 +12,8 @@
       "type": "http",
       "url": "https://mcp.uservox.ai/mcp"
     }
-  }
+  },
+  "repository": "https://github.com/girnarai/uservox-mcp",
+  "privacyPolicyUrl": "https://uservox.ai/privacy",
+  "license": "SEE LICENSE IN LICENSE"
 }
