@@ -7,9 +7,9 @@
   },
   "plugins": [
     {
-      "name": "uservox-mcp",
+      "name": "uservox",
       "source": "./plugins/uservox-mcp",
-      "description": "Read and act on Uservox leads, calls, agents, analytics and WhatsApp from Claude Code."
+      "description": "Uservox MCP for Claude Code: read/write CRM data plus explicit send, publish, create, delete/archive and change access tools; no payment or credit tool. See the plugin README for the full list."
     }
   ]
 }
