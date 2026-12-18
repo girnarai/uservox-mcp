@@ -9,7 +9,7 @@
     {
       "name": "uservox",
       "source": "./plugins/uservox-mcp",
-      "description": "Uservox MCP for Claude Code: read/write CRM data plus explicit send, publish, create, delete/archive and change access tools; no payment or credit tool. See the plugin README for the full list."
+      "description": "Uservox MCP for Claude Code: read/write CRM data plus explicit send, publish, create, delete/archive and change access tools; no payment or credit tool. Where call recording is enabled, calls are recorded for training and quality; the agent opens with a spoken recording notice. See the plugin README for the full list."
     }
   ]
 }

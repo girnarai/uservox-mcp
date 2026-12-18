@@ -15,6 +15,14 @@ transcripts, analytics, agents and WhatsApp. Remote MCP over OAuth 2.1 with PKCE
 Then run `/mcp` and approve the consent screen in the browser tab that opens.
 The plugin adds one remote server, `uservox`, at `https://mcp.uservox.ai/mcp`.
 
+## Calls and recordings
+
+Where call recording is enabled, Uservox voice calls are recorded for training and quality. The agent opens each call with a spoken
+recording notice before the conversation continues, so the person called is told. The connector
+itself does not create, start or stop a recording: it returns links to recordings that already exist
+(`recordings_get_url`), and `transcription_create` (admin only) transcribes an existing call
+recording. It cannot dial, listen live or delete a recording.
+
 ## What the tools can do — in plain words
 
 Every tool is an explicit call made by the signed-in user's own AI client. The MCP server runs no
@@ -24,7 +32,7 @@ call-quality sampling and asynchronous exports.
 
 A read-only grant sees only the 89 read tools and none of the writes.
 
-  Read        leads, call records, transcripts and summaries, agents, processes, FAQ sets, SOPs,
+  Read        leads, call records, transcripts, summaries and recording links, agents, processes, FAQ sets, SOPs,
               WhatsApp templates / conversations / settings / contacts, phone lists, analytics,
               decisions, attempts, call quality; billing and admin reads on the grants that allow them.
 
